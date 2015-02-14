@@ -31,3 +31,5 @@ and orchestration languages, thus easing the development of composite services.
 The high level of abstraction of Criojo could allow developers to write very concise orchestrations since message exchanges are represented in a natural and intuitive way.
 
 # Presentation
+
+<iframe src="//www.slideshare.net/slideshow/embed_code/44678700" width="476" height="400" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
