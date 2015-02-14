@@ -32,4 +32,4 @@ The high level of abstraction of Criojo could allow developers to write very con
 
 # Presentation
 
-<iframe src="//www.slideshare.net/slideshow/embed_code/44678700" width="476" height="400" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<iframe src="https://www.slideshare.net/slideshow/embed_code/44678700" width="427" height="356" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="https://www.slideshare.net/secret/3nzV293L65NOeY" title="CRIOJO: A Chemical Programming Language for Orchestrating Services" target="_blank">CRIOJO: A Chemical Programming Language for Orchestrating Services</a> </strong> from <strong><a href="http://www.slideshare.net/MayleenLacouture" target="_blank">Mayleen Lacouture</a></strong> </div>
